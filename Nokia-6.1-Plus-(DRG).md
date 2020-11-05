@@ -16,7 +16,7 @@ It was released in July 2018.
 | Camera (Back)           | 16 MP, f/2.0, 1.0µm, PDAF, 5 MP, f/2.4, (depth)                                                                                |
 | Camera (Front)          | 16 MP, f/2.0, 1/3.1", 1.0µm                                                                                                    |
 
-### Port status
+## Port status
 |         Component | Status | Details            |
 |------------------:|:------:|--------------------|
 |          AppArmor |    Y   |                    |
@@ -34,3 +34,5 @@ It was released in July 2018.
 
 ### Maintainer
 - Sid127
+
+![Nokia 6.1 Plus](https://camo.githubusercontent.com/fc0163a4fd860c1446347d2b5719fa331951d5b7707e3c106fcc4ae3c75d003d/68747470733a2f2f66646e322e67736d6172656e612e636f6d2f76762f706963732f6e6f6b69612f6e6f6b69612d78362d332e6a7067)
