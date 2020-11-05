@@ -14,5 +14,7 @@ _Note: If the device is ever stuck on splash screen/Android One logo during boot
 
 ## Downloads
 [Erfan's GSI](https://build.lolinet.com/file/halium/GSI/)
+
 [MrCyjaneK's GSI](https://github.com/ubports-oneplus6/documentation/releases/download/1.2/target.zip)
+
 [Vendor images](https://sourceforge.net/projects/sid-drg/files/halium/)
