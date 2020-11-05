@@ -11,6 +11,8 @@ No matter which device you're on, installation will remain the same. Thoroughly 
 
 _Note: If the device is ever stuck on splash screen/Android One logo during boot, force a reboot using the hardware buttons_
 
+_Default Password is phablet_
+
 
 ## Downloads
 [Erfan's GSI](https://build.lolinet.com/file/halium/GSI/)
