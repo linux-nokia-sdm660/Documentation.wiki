@@ -3,7 +3,7 @@
 Nokia 7 Plus (codenamed "B2N") is a high-end mid-range smartphone from Nokia.
 It was announced and released in march 2018.
 
-_**This device needs further testing. To contribute contact the maintainer**_
+_**This device needs further testing. To contribute, contact the maintainer**_
 
 ## Device specifications
 
