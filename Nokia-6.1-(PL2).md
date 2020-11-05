@@ -16,10 +16,7 @@ It was released in April 2018.
 | Camera (Back)           | 16 MP, f/2.0, 27mm (wide), 1.0µm, PDAF, Zeiss optics, dual-LED dual-tone flash, panorama, HDR, 2160p@30fps, 1080p@30fps        |
 | Camera (Front)          | 8 MP, f/2.0, 1/4", 1.12µm, 1080p@30fps                                                                                         |
 
-![Nokia 6.1](https://camo.githubusercontent.com/8c685b0b51dd3f944b0d4abcb355be031b41f86e992517de5bce0603c356ee4c/68747470733a2f2f63646e322e67736d6172656e612e636f6d2f76762f706963732f6e6f6b69612f6e6f6b69612d362d323031382d312e6a7067)
-
-
-### Port status
+## Port status
 |         Component | Status | Details            |
 |------------------:|:------:|--------------------|
 |          AppArmor |    Y   |                    |
@@ -37,3 +34,5 @@ It was released in April 2018.
 
 ### Maintainer
 - Sid127
+
+![Nokia 6.1](https://camo.githubusercontent.com/8c685b0b51dd3f944b0d4abcb355be031b41f86e992517de5bce0603c356ee4c/68747470733a2f2f63646e322e67736d6172656e612e636f6d2f76762f706963732f6e6f6b69612f6e6f6b69612d362d323031382d312e6a7067)
