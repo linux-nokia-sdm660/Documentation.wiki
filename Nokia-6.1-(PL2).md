@@ -1,4 +1,7 @@
-# Nokia 6.1 - PL2
+# Information for Nokia 6.1
+
+The Nokia 6.1 (codenamed _"plate2"_ , TLA _"PL2"_) is a mid-range smartphone from Nokia.
+It was released in April 2018.
 
 | Component               | Details                                                                                                                        |
 | -----------------------:|:------------------------------------------------------------------------------------------------------------------------------ |
