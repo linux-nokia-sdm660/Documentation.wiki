@@ -5,6 +5,6 @@
 ## What is Ubuntu Touch?
 Ubuntu Touch is the touch-friendly mobile version of Ubuntu. This operating system is developed and maintained by  UBports : An international community of passionate volunteers. This means Ubuntu Touch is 100% community driven and independent.
 
-[https://ubuntu-touch.io](Read More)
+[Read more](https://ubuntu-touch.io)
 
 ### Head to one of the other wiki pages for more information
